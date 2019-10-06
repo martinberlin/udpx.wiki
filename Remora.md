@@ -1,0 +1,2 @@
+Remora is a simple pseudo animation language that works as a companion to Orca receiving UDP short instructions and sending animations to addressable LED stripes.
+We made Remora since we wanted a simple way to trigger fast animations from [ORCΛ](https://github.com/hundredrabbits/Orca). 
