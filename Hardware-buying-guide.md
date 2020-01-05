@@ -1,5 +1,5 @@
 **udpx** protocol supports any data flow. But please be aware that the [Android application](https://play.google.com/store/apps/details?id=io.cordova.udpx) is designed to support led matrixes that are stackable one under the other and hence the rows will contain the larger side of the pixels. That sounds not so easy to understand, was not also for me when I designed the application, so let's make a more visual example.
-One the products suited for this in [https://www.aliexpress.com/item/32390846029.html](Alixpress BTF lighting store) they have very different data flows. 
+One the products suited for this in Aliexpress BTF lighting store they have very different data flows. 
 Good suited are the [11x44 RGB Led Matrix](https://www.aliexpress.com/item/32945260788.html), that the flow is like the following: 
 ```
  -------------> 44
