@@ -20,6 +20,7 @@ This will imply that to support video you need to stack panels horizontally and 
 You can of course tweak the [Android app that is open source](https://github.com/martinberlin/udpx-app) and code in javascript something to support any Led Matrix. It's not currently in our plans to support every Led matrix since it will be a daunting task and also the video idea was just a cool idea and functionality but is not the main goal of the **udpx** repositories.
 
 To provide a more visual example, this is how the data will flow from the top left corner close the ESP32 controller, to the end of the first 11x44 matrix:
-[http://udpx.fasani.de/assets/11x44.gif](Click to see a GIF example).
+
+[http://udpx.fasani.de/assets/11x44.gif](Click to see a GIF example)
 
 Take some extra minutes to check the wiring! It's very important if you want to get video right out of the Android application.
