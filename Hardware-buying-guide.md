@@ -21,6 +21,6 @@ You can of course tweak the [Android app that is open source](https://github.com
 
 To provide a more visual example, this is how the data will flow from the top left corner close the ESP32 controller, to the end of the first 11x44 matrix:
 
-[http://udpx.fasani.de/assets](Click to see a GIF example)
+<img src="http://udpx.fasani.de/assets/11x44.gif" alt="11x44" width="960" height="544">
 
 Take some extra minutes to check the wiring! It's very important if you want to get video right out of the Android application.
