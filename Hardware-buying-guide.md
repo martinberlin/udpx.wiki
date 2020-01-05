@@ -13,6 +13,8 @@ Other displays are wired in the smaller part. So for example the 8x32 is not wir
 ----> 8 
 <---- x 32 rows This is not supported by our app. 
 ```
+Check how this is internally wired:
+![8*32 NOT supported!](http://udpx.fasani.de/assets/8x32.png)
 
 You can of course tweak the [Android app that is open source](https://github.com/martinberlin/udpx-app) and code in javascript something to support any Led Matrix. It's not currently in our plans to support any Led matrix since the video idea was just an added functionality but not the main goal of this repository.
 
