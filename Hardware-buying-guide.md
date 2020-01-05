@@ -3,7 +3,7 @@ So if you want to use the Android app to send video check to buy the correct typ
 Good suited are the [11x44 RGB Led Matrix](https://www.aliexpress.com/item/32945260788.html), that the flow is like the following: 
 ```
  -------------> 44
-<------------- in 11 rows
+ <------------- x 11 rows
 ```
 
 ![11*44](http://udpx.fasani.de/assets/11x44.png)
@@ -11,7 +11,7 @@ Good suited are the [11x44 RGB Led Matrix](https://www.aliexpress.com/item/32945
 Other displays are wired in the smaller part. So for example the 8x32 is not wired in the opposite way:
 ```
 ----> 8 
-<---- in 32 rows This is not supported by our app. 
+<---- x 32 rows This is not supported by our app. 
 ```
 
 You can of course tweak the [Android app that is open source](https://github.com/martinberlin/udpx-app) and code in javascript something to support any Led Matrix. It's not currently in our plans to support any Led matrix since the video idea was just an added functionality but not the main goal of this repository.
